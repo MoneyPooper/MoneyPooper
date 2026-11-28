@@ -32,13 +32,13 @@ These are some of the languages I've worked with or explored.
 
 | Language | Interest |
 |---|---|
-| Java | Primary language |
-| Python | Automation, Discord bots, scripting |
-| JavaScript | Web development |
-| TypeScript | Web development |
-| C | Systems programming |
-| C++ | General-purpose development |
-| Rust | Systems programming and exploration |
+| ![Java](https://shields.io) | Primary language |
+| ![Python](https://shields.io) | Automation, Discord bots, scripting |
+| ![JavaScript](https://shields.io) | Web development |
+| ![TypeScript](https://shields.io) | Web development |
+| ![C](https://shields.io) | Systems programming |
+| ![C++](https://shields.io) | General-purpose development |
+| ![Rust](https://shields.io) | Systems programming and exploration |
 
 ## Tools & Technologies
 
