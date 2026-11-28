@@ -31,14 +31,14 @@ A few things about me:
 These are some of the languages I've worked with or explored.
 
 | Language | Interest |
-|---|---|
-| ![Java](https://shields.io) | Primary language |
-| ![Python](https://shields.io) | Automation, Discord bots, scripting |
-| ![JavaScript](https://shields.io) | Web development |
-| ![TypeScript](https://shields.io) | Web development |
-| ![C](https://shields.io) | Systems programming |
-| ![C++](https://shields.io) | General-purpose development |
-| ![Rust](https://shields.io) | Systems programming and exploration |
+| --- | --- |
+| ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) | Primary language |
+| ![Python](https://img.shields.io/badge/python-3670A0.svg?style=flat&logo=python&logoColor=ffdd54) | Automation, Discord bots, scripting |
+| ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) | Web development |
+| ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) | Web development |
+| ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) | Systems programming |
+| ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) | General-purpose development |
+| ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white) | Systems programming and exploration |
 
 ## Tools & Technologies
 
