@@ -370,11 +370,6 @@ I use GitHub to showcase my development work, experiments, and projects.
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoneyPooper&layout=compact&hide_border=true&theme=transparent" height="180" />
 </p>
 
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MoneyPooper&theme=github-compact&hide_border=true" width="100%" />
-</p>
 
 ### Profile Details
 
