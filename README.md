@@ -5,7 +5,7 @@
 **Developer | Programmer | AI Security Research Enthusiast | Software Engineering**  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,python,javascript,typescript,nextjs,discord,vscode,arch,mint,kali,ubuntu,debian,androidstudio,figma,mongodb,mysql,postgres,sqlite,github,idea,pycharm,git,css,paperapi" />
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,python,rust,javascript,typescript,nextjs,discord,vscode,arch,mint,kali,ubuntu,debian,androidstudio,figma,mongodb,mysql,postgres,sqlite,github,idea,pycharm,git,css,cpp" />
    </p>
 
 
