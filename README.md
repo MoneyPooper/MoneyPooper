@@ -139,7 +139,7 @@ Fun fact: I used IntelliJ IDEA before Visual Studio Code became my primary edito
 
 ### Platforms & Deployment
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux" />
 </p>
 
@@ -148,6 +148,7 @@ I've explored several platforms for deploying websites and managing development 
 - **Vercel:** Website deployment and hosting.
 - **Cloudflare:** DNS, domain management, and web infrastructure.
 - **Windows:** My primary development environment.
+- **Linux** My secondary OS
 
 I'm interested in understanding how applications move from local development environments to production environments.
 
