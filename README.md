@@ -382,7 +382,7 @@ I use GitHub to showcase my development work, experiments, and projects.
 ### Profile Details
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MoneyPooper&label=Profile%20Views&color=808080&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=MoneyPooper&label=Profile%20Views&color=808080&style=plastic" />
 </p>
 
 ---
