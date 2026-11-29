@@ -3,7 +3,7 @@
 **Developer | Programmer | AI Security Research Enthusiast | Software Engineering**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,c+,c++,python,javascript,typescript,nextjs" />
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,python,javascript,typescript,nextjs,discord,minecraft" />
 </p>
 
 
