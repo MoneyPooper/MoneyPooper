@@ -1,5 +1,6 @@
-<img width="2048" height="682" alt="JohnDoedev" src="https://github.com/user-attachments/assets/b5a01b04-11e5-4ac4-8d40-0371e7111dcd" />
-# Hi, I'm JohnDoeDev
+<img width="2048" height="682" alt="JohnDoedev(1)" src="https://github.com/user-attachments/assets/671ace9d-f09c-4ce7-a5b4-d684fa8c14d4" />
+
+# Hey, i'm JohnDoeDev
 
 **Developer | Programmer | AI Security Research Enthusiast | Software Engineering**  
 
