@@ -1,48 +1,44 @@
-<img width="2048" height="682" alt="JohnDoedev(1)" src="https://github.com/user-attachments/assets/671ace9d-f09c-4ce7-a5b4-d684fa8c14d4" />
+ <img width="2048" height="682" alt="JohnDoedev Banner" src="https://github.com/user-attachments/assets/671ace9d-f09c-4ce7-a5b4-d684fa8c14d4" />
 
 # Hey, I'm JohnDoeDev, just a young AI nerd
 
-**Developer | Programmer | AI Security Research Enthusiast | Software Engineering**  
+**Developer | Programmer | AI Security Research Enthusiast | Software Engineering**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,cpp,python,rust,javascript,typescript,nextjs,discord,spotify,vscode,arch,mint,kali,ubuntu,debian,figma,mongodb,mysql,postgres,sqlite,github,idea,git,css" />
-   </p>
+</p>
 
+I'm a young developer who enjoys building software, experimenting with technology, and figuring out how things work behind the scenes.
 
-I'm a developer who enjoys building software, experimenting with different technologies, and exploring how things work behind the scenes. Most of my interests revolve around software development, cybersecurity, artificial intelligence, automation, and creating tools that solve actual problems.
+Java is my main programming language, but I don't stick to just one area of development. I've worked on Discord bots, Minecraft plugins, websites, networking projects, automation tools, and AI security experiments.
 
-My primary programming language is **Java**, although I regularly experiment with other languages depending on what I'm building. I enjoy working on everything from Discord bots and Minecraft plugins to web applications, automation systems, and AI security experiments.
+I'm also interested in cybersecurity and artificial intelligence, particularly understanding how systems behave, where they can fail, and how those weaknesses can be addressed.
 
-I don't really like limiting myself to one particular area of development. There's always something new to learn, something interesting to experiment with, or something that could be built better.
+I mostly learn by building things myself. Sometimes that means starting a completely new project, and sometimes it means spending hours debugging something that should have taken five minutes.
 
 ---
 
 ## About Me
 
-I'm someone who enjoys learning through actually building things. Rather than sticking exclusively to tutorials, I prefer experimenting with technologies, exploring documentation, troubleshooting problems, and figuring out how different systems work.
+A few things about me:
 
-A lot of my development experience comes from personal projects. Some are small experiments, while others involve considerably more planning, development, testing, and debugging.
+- Java is my primary programming language.
+- I used IntelliJ IDEA before switching to Visual Studio Code.
+- I develop Discord bots using Python and `discord.py`.
+- I'm interested in Minecraft plugin and server development.
+- I've built web applications using modern frontend technologies.
+- I enjoy experimenting with networking and infrastructure.
+- I'm interested in cybersecurity, reverse engineering, and AI security.
+- I've successfully identified jailbreak vulnerabilities in three different AI models.
+- I enjoy building practical tools instead of just collecting project ideas.
+- I prefer lightweight applications and avoiding unnecessary complexity.
+- I like learning how things work instead of blindly copying code.
 
-Here are a few things about me:
-
-- My primary programming language is **Java**.
-- I also work with Python, JavaScript, TypeScript, C, C++, and Rust.
-- I originally used **IntelliJ IDEA** before moving to Visual Studio Code.
-- I develop Discord bots, automation tools, and server-related software.
-- I have experience working with Python and the discord.py library.
-- I'm interested in Minecraft server development and plugin development.
-- I enjoy experimenting with web technologies and modern frontend frameworks.
-- I'm interested in cybersecurity, application security, and AI security research.
-- I've experimented with jailbreak techniques against three different AI models.
-- I enjoy investigating unexpected software behavior and understanding why things break.
-- I prefer building practical projects instead of collecting unfinished ideas.
-- I enjoy working with lightweight applications and systems that don't unnecessarily consume resources.
-
-I consider myself someone who is still learning. There's a lot about programming and computer science that I haven't explored yet, and that's one of the reasons I enjoy development.
+I'm still learning and have plenty of things I want to explore. That's honestly one of my favorite parts of programming.
 
 ## Programming Languages
 
-Java is my main language, but I don't restrict myself to it. Different projects require different tools, and I enjoy learning new languages when there's a reason to use them.
+Java is the language I spend most of my development time working with. I also experiment with other languages depending on the project.
 
 ### Primary Language
 
@@ -52,18 +48,18 @@ Java is my main language, but I don't restrict myself to it. Different projects 
 
 **Java**
 
-Java is the language I spend most of my time working with. I'm particularly interested in object-oriented programming, application development, backend logic, and building software with reusable and maintainable code.
+Java is my main language. I particularly enjoy object-oriented programming, application development, backend logic, and Minecraft plugin development.
 
-Some areas I enjoy exploring include:
+Some things I've explored:
 
-- Object-oriented programming.
-- Classes, interfaces, and inheritance.
-- Collections and data structures.
-- Exception handling.
-- File handling and JSON-based storage.
-- Backend application logic.
-- Minecraft plugin development.
-- Software architecture and project organization.
+- Object-oriented programming
+- Classes, interfaces, and inheritance
+- Collections and data structures
+- Exception handling
+- File handling and JSON storage
+- Application architecture
+- Backend development
+- Minecraft plugin development
 
 ### Other Languages
 
@@ -71,20 +67,20 @@ Some areas I enjoy exploring include:
   <img src="https://skillicons.dev/icons?i=python,javascript,typescript,c,cpp,rust" />
 </p>
 
-| Language | Areas of Interest |
+| Language | What I use or explore it for |
 |---|---|
-| Python | Discord bots, automation, scripting, backend development |
-| JavaScript | Web development, frontend functionality |
+| Python | Discord bots, automation, scripting |
+| JavaScript | Web development and frontend functionality |
 | TypeScript | Type-safe application development |
-| C | Low-level programming and computer fundamentals |
-| C++ | Systems programming and performance-oriented software |
-| Rust | Memory safety and systems programming |
+| C | Low-level programming |
+| C++ | General-purpose and systems programming |
+| Rust | Systems programming and memory safety |
 
-I enjoy experimenting with different languages because each one introduces different ways of approaching software development.
+I wouldn't claim to be an expert in every language here. Some are languages I've worked with more extensively, while others are technologies I'm still exploring.
 
 ## Technology Stack
 
-These are some of the technologies, platforms, and tools I work with or have explored.
+Here are some of the technologies, platforms, and tools I've used or experimented with.
 
 ### Web Development
 
@@ -92,19 +88,17 @@ These are some of the technologies, platforms, and tools I work with or have exp
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs" />
 </p>
 
-My interests in web development include building functional websites, experimenting with frontend frameworks, and understanding how modern web applications are structured.
+I enjoy building websites and experimenting with modern frontend technologies.
 
-Technologies I've worked with or explored:
+Some of the technologies I've worked with:
 
-- HTML5
-- CSS3
-- JavaScript
-- TypeScript
+- HTML5 and CSS3
+- JavaScript and TypeScript
 - React
 - Next.js
 - Node.js
 
-I'm particularly interested in how frontend and backend components communicate, how applications handle data, and how websites can be deployed efficiently.
+I've also explored website deployment, DNS configuration, domain management, and connecting frontend applications to backend services.
 
 ### Backend & Application Development
 
@@ -112,21 +106,21 @@ I'm particularly interested in how frontend and backend components communicate, 
   <img src="https://skillicons.dev/icons?i=java,python,nodejs" />
 </p>
 
-I enjoy working on application logic and backend functionality.
+I enjoy working on the logic behind applications just as much as their interfaces.
 
-Some areas I explore:
+Things I've worked with or explored include:
 
-- Application architecture.
-- API development and integration.
-- Command-based applications.
-- JSON file storage.
-- Authentication systems.
-- Data validation.
-- Error handling.
-- Logging and debugging.
-- Lightweight backend services.
+- API integration
+- Application logic
+- Authentication systems
+- JSON-based storage
+- Data validation
+- Error handling
+- Logging and debugging
+- Command-based applications
+- Lightweight backend services
 
-I particularly enjoy developing applications that can operate without requiring unnecessary infrastructure.
+I don't believe every project needs a database or a complicated infrastructure setup. Sometimes a well-organized JSON file is all a small application needs.
 
 ### Development Tools & IDEs
 
@@ -136,228 +130,259 @@ I particularly enjoy developing applications that can operate without requiring 
 
 | Tool | Purpose |
 |---|---|
-| IntelliJ IDEA | Java development and project management |
-| Visual Studio Code | General-purpose code editing |
+| IntelliJ IDEA | Java development |
+| Visual Studio Code | General-purpose development |
 | Git | Version control |
 | GitHub | Code hosting and project management |
-| Windows Terminal / CMD | Command-line development and troubleshooting |
+| Windows Terminal / CMD | Command-line work |
 
-Fun fact: I used IntelliJ IDEA before Visual Studio Code became my primary editor.
+A small fun fact: IntelliJ IDEA was my first main development environment before I moved to VS Code.
 
-### Platforms & Deployment
+### Platforms & Operating Systems
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux" />
 </p>
 
-I've explored several platforms for deploying websites and managing development projects.
-
-- **Vercel:** Website deployment and hosting.
-- **Cloudflare:** DNS, domain management, and web infrastructure.
+- **Vercel:** Website deployment.
+- **Cloudflare:** DNS, domains, and web infrastructure.
 - **Windows:** My primary development environment.
-- **Linux** My secondary OS
+- **Linux:** An operating system I enjoy exploring.
 
-I'm interested in understanding how applications move from local development environments to production environments.
+I've experimented with different Linux distributions, including Ubuntu, Debian, Linux Mint, Arch Linux, and Kali Linux.
 
 ---
 
-## Areas of Development
+## Things I Build
+
+I don't really have one specific type of project. I enjoy working on different things depending on what interests me at the time.
 
 ### 1. Discord Bot Development
 
-Discord bot development is one of the areas I've spent considerable time experimenting with.
+Discord bot development is one of the areas I've spent quite a bit of time working on.
 
-I primarily use Python and the `discord.py` library to build bots with different features and functionality.
+I primarily use Python and `discord.py` to build bots with different commands, features, and automation systems.
 
-Some of the things I've worked on include:
+Some functionality I've worked with:
 
-- Slash commands.
-- Application commands.
-- Moderation systems.
-- Announcement systems.
-- Ticket management.
-- Automated responses.
-- Server utilities.
-- Role management.
-- Permission handling.
-- Logging systems.
-- Configuration management.
-- JSON-based data storage.
-- Error handling.
-- Background tasks.
+- Slash commands and application commands
+- Moderation systems
+- Ticket management
+- Announcement systems
+- Role management
+- Permission handling
+- Automated responses
+- Logging systems
+- Configuration management
+- JSON-based storage
+- Background tasks
+- Error handling
 
-I also enjoy developing larger Discord bots with multiple interconnected features rather than just simple command-based bots.
+I particularly enjoy building larger bots where different features work together rather than making a bot that only has a handful of basic commands.
 
-One thing I particularly appreciate is building applications without introducing unnecessary complexity. For smaller projects, JSON storage can be a perfectly reasonable alternative to setting up an entire database.
+One of my preferences is keeping projects reasonably simple. I don't want to introduce an entire database system when JSON storage is perfectly sufficient for the requirements.
 
 ### 2. AppMaker
 
-**AppMaker** is one of my personal projects involving Discord bot hosting and related services.
+**AppMaker** is a Discord-based bot development studio that I've worked on.
 
-The idea revolves around making Discord bot hosting more accessible while providing a system for managing customer requests and hosting-related operations.
+The idea is pretty straightforward: people can request Discord bot developers and hosting managers through the AppMaker community.
 
-Some of the development areas associated with AppMaker include:
+It's a paid service, and the project involves more than just writing bot code.
 
-- Discord bot functionality.
-- Hosting-related automation.
-- Customer request management.
-- Ticket systems.
-- Administrative commands.
-- Announcement functionality.
-- Website development.
-- Service management.
-- Deployment and infrastructure considerations.
+Some of the things I've worked on include:
 
-I've also worked on a dedicated Discord bot for AppMaker, including commands and functionality designed around the project's operations.
+- Discord bot development
+- Custom bot functionality
+- Ticket and request management
+- Administrative commands
+- Announcement systems
+- Customer request workflows
+- Website development
+- Service management
 
-Working on AppMaker has given me opportunities to explore more than just programming. It also involves thinking about how an actual service operates, how its features should interact, and how administrative workflows can be improved.
+I've also developed a dedicated Discord bot to help with AppMaker's operations.
+
+Working on AppMaker has been interesting because it combines programming with the practical side of running a service. There's a lot to consider beyond simply making something work.
 
 ### 3. Minecraft Development
 
-Minecraft development is another area I'm interested in, particularly server-side development and plugin functionality.
+Minecraft development is another area I enjoy, especially working with Java and server-side functionality.
 
-I'm interested in building plugins that introduce useful functionality while keeping performance and maintainability in mind.
+I'm interested in creating plugins that provide useful features while keeping performance and maintainability in mind.
 
-Some areas I enjoy exploring include:
+Some of the areas I'm interested in:
 
-- Bukkit and Spigot ecosystems.
-- Paper server environments.
-- Plugin architecture.
-- Command registration.
-- Event listeners.
-- Player management.
-- Permission systems.
-- Authentication functionality.
-- Server security.
-- Configuration management.
+- Bukkit and Spigot
+- Paper servers
+- Plugin architecture
+- Command registration
+- Event listeners
+- Player management
+- Permission systems
+- Authentication functionality
+- Server security
+- Configuration management
 
-I find Minecraft plugin development interesting because it combines Java programming with practical application development.
+I like how Minecraft plugin development combines Java programming with practical server administration.
 
-### 4. Cybersecurity & Application Security
+### 4. Networking & Network Simulation
 
-I'm also interested in cybersecurity, especially understanding how applications behave when interacting with unexpected inputs or unusual conditions.
+I've also explored networking and building projects around network infrastructure.
 
-My interests include:
+One of my projects is **TopologySim**, a browser-based network topology simulation project.
 
-- Application security.
-- Software vulnerabilities.
-- Input validation.
-- Authentication security.
-- Access control.
-- Secure coding practices.
-- Reverse engineering fundamentals.
-- Security testing.
-- Responsible vulnerability research.
+I'm interested in experimenting with network devices, connections, network layouts, and how different components interact in a simulated environment.
 
-I enjoy understanding why security issues happen rather than simply learning about their existence.
+Networking is an area I'd like to explore further, particularly routing, switching, network architecture, and infrastructure.
 
-I believe that understanding how software can fail is an important part of learning how to build better software.
+### 5. Web Development
 
-### 5. AI Security Research
+I also enjoy building websites and experimenting with frontend technologies.
 
-Artificial intelligence security is the biggest subject I find interesting.
+Some of the things I work with:
 
-I've experimented with AI model behavior, including jailbreak techniques against three different AI models.
+- Responsive websites
+- React applications
+- Next.js projects
+- Frontend functionality
+- CSS styling
+- API integration
+- Website deployment
+- Domain management
+- DNS configuration
+- Performance improvements
 
-Some of the areas I've explored or am interested in exploring include:
+I enjoy the process of taking an idea and turning it into an actual working website.
 
-- Prompt injection.
-- AI jailbreak techniques.
-- Instruction hierarchy.
-- Model behavior analysis.
-- Safety boundary testing.
-- Adversarial prompting.
-- AI security weaknesses.
-- Responsible AI red teaming.
+### 6. Automation & Developer Tools
 
-Fun fact: I tested DeepSeek 1 thousand times in one day, and my total hours testing AI is 3205!
+I like creating small tools that make repetitive tasks easier.
 
-I find it interesting how different models can respond differently to similar inputs, and how their instruction-following behavior can change depending on context.
+This includes automation scripts, command-line utilities, application helpers, and other development-related experiments.
 
-My interest is primarily in understanding these systems, identifying weaknesses, and learning more about AI security.
+I don't think every project needs to be a massive application. Sometimes a small utility that does one thing properly is more useful than something unnecessarily complicated.
 
-### 6. Web Development
+---
 
-I also enjoy building websites and experimenting with modern web development technologies.
+## AI Security & Red Teaming
 
-My interests include:
+This is probably one of my most interesting areas of research.
 
-- Responsive website development.
-- Frontend development.
-- React applications.
-- Next.js projects.
-- Website deployment.
-- Domain management.
-- DNS configuration.
-- API integration.
-- UI implementation.
-- Website performance.
+I've spent months experimenting with different large language models, studying their behavior, and testing how their safety mechanisms respond to adversarial instructions.
 
-I like exploring how websites are structured and how different components work together to create a complete application.
+I've successfully jailbroken three different AI models:
+
+- DeepSeek
+- Grok by xAI
+- Qwen by Alibaba
+
+My testing involved multi-turn interactions and instruction-framing techniques that exposed weaknesses in their safety guardrails.
+
+Rather than simply keeping the findings to myself, I decided to submit responsible disclosure reports to the respective providers.
+
+### Responsible Disclosures
+
+| Reference | Provider | Finding |
+|---|---|---|
+| ADV-001 | DeepSeek | Successful jailbreak identification |
+| ADV-002 | xAI / Grok | Successful jailbreak identification |
+| ADV-003 | Alibaba / Qwen | Successful jailbreak identification |
+
+**All three reports were submitted to their respective providers.**
+
+I intentionally keep raw jailbreak prompts, exploit strings, and potentially harmful outputs private.
+
+### Areas of Interest
+
+- LLM Jailbreaks
+- Prompt Injection
+- Instruction Hierarchy
+- AI Guardrail Bypasses
+- Adversarial Prompting
+- Model Behavior Analysis
+- AI Safety Evaluation
+- Responsible AI Red Teaming
+
+### Platforms I've Explored
+
+- [Lakera Gandalf](https://gandalf.lakera.ai/)
+- [Lakera Play](https://play.lakera.ai/)
+- [Gray Swan Arena](https://app.grayswan.ai/)
+
+I prefer conducting security experiments in authorized environments and using controlled, harmless test cases.
+
+### A Few Research Facts
+
+- I've tested DeepSeek extensively, including around 1,000 tests in a single day.
+- My personal tracking of AI testing time has reached approximately 3,205 hours.
+- I've tested multiple AI providers rather than focusing on a single model.
+- I've submitted three responsible disclosure reports.
+
+My main interest is understanding how these systems behave, identifying weaknesses, and learning how AI safety can be improved.
 
 ---
 
 ## Projects & Experiments
 
-I enjoy working on different projects, whether they're complete applications, small utilities, or experiments designed to help me understand a particular technology.
+I enjoy working on a mixture of personal projects, experiments, and applications.
 
-Some of the project categories I spend time on include:
+Some of the areas my projects cover:
 
-| Project Category | Description |
+| Category | Description |
 |---|---|
-| Discord Bots | Feature-rich bots with commands, automation, and server utilities |
-| AppMaker | Discord bot hosting and related service infrastructure |
-| Minecraft Plugins | Java-based plugins and server-side functionality |
-| AI Security Experiments | Testing AI model behavior and security boundaries |
+| Discord Bots | Custom bots, commands, automation, and server utilities |
+| AppMaker | Discord-based bot development studio |
+| Minecraft Plugins | Java-based server functionality and utilities |
+| TopologySim | Browser-based network topology simulation |
+| AI Security | LLM behavior testing and red-team experiments |
 | Web Applications | Websites and frontend/backend experiments |
-| Automation Tools | Small applications designed to automate repetitive tasks |
-| Authentication Systems | Login, registration, and access-control functionality |
-| Developer Utilities | Tools that simplify development workflows |
+| Automation | Scripts and tools for repetitive tasks |
+| Authentication | Login, registration, and access-control functionality |
+| Developer Utilities | Small tools for development workflows |
 
-I don't consider every experiment a finished project. Sometimes the purpose of building something is simply to understand how a particular concept works.
-
----
+Not every experiment becomes a finished product. Sometimes I build something simply because I want to understand how it works.
 
 ## Development Philosophy
 
-I have a few general preferences when developing software.
+I have a few preferences when it comes to writing software.
 
 **1. Keep things practical.**
 
-I prefer implementing functionality that actually serves a purpose instead of adding features just to make a project look impressive.
+I prefer features that actually serve a purpose instead of adding functionality just to make a project look impressive.
 
 **2. Avoid unnecessary complexity.**
 
-Not every project needs a complicated architecture, multiple external services, or a database. The technology should match the actual requirements.
+Not every application needs a complicated architecture, multiple external services, or a database.
 
 **3. Understand what you're building.**
 
-I believe it's important to understand the code and systems behind a project instead of blindly copying implementations.
+I prefer knowing what's happening behind the code instead of blindly copying implementations.
 
 **4. Test things properly.**
 
-Something working once doesn't necessarily mean it's reliable. Testing, debugging, and handling unexpected behavior are important parts of development.
+Getting something to work once doesn't necessarily mean it's reliable. Debugging and handling unexpected behavior are part of development.
 
-**5. Keep learning.**
+**5. Build things yourself.**
 
-Programming languages, frameworks, and technologies change constantly. I enjoy exploring new tools and improving my understanding of existing ones.
+Tutorials are useful, but I find that working on actual projects teaches me a lot more about solving problems.
 
-**6. Build real projects.**
+**6. Keep improving.**
 
-I find that developing actual applications is one of the most effective ways to learn programming.
+I don't expect every project to be perfect on its first attempt. There's always something that can be improved.
 
 ---
 
 ## Development Environment
 
-Here's a more detailed overview of my development environment and the technologies I use or explore.
+Here's a quick overview of my development setup and the technologies I use or explore.
 
 | Category | Technology |
 |---|---|
-| Primary Programming Language | Java |
+| Primary Language | Java |
 | Additional Languages | Python, JavaScript, TypeScript, C, C++, Rust |
 | Java IDE | IntelliJ IDEA |
-| Primary Code Editor | Visual Studio Code |
+| Code Editor | Visual Studio Code |
 | Operating System | Windows |
 | Discord Development | Python, discord.py |
 | Web Development | HTML, CSS, JavaScript, React, Next.js |
@@ -366,22 +391,19 @@ Here's a more detailed overview of my development environment and the technologi
 | Code Hosting | GitHub |
 | Deployment | Vercel |
 | Infrastructure | Cloudflare |
-| Data Storage | JSON |
-| Minecraft Development | Java, Bukkit/Paper ecosystems |
+| Data Storage | JSON, SQLite, MySQL, PostgreSQL, MongoDB |
+| Minecraft Development | Java, Bukkit/Paper |
 
 ---
 
 ## GitHub Statistics
 
-I use GitHub to showcase my development work, experiments, and projects.
+Here's a little overview of my GitHub activity and the languages appearing in my public repositories.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MoneyPooper&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoneyPooper&layout=compact&hide_border=true&theme=transparent" height="180" />
 </p>
-
-
-### Profile Details
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MoneyPooper&label=Profile%20Views&color=808080&style=plastic" />
@@ -391,43 +413,49 @@ I use GitHub to showcase my development work, experiments, and projects.
 
 ## What I'm Currently Interested In
 
-There are several areas I'd like to continue exploring and improving my skills in:
+There are plenty of things I still want to learn and experiment with.
+
+Some of them include:
 
 - Improving my Java programming skills.
 - Developing more advanced Python applications.
-- Exploring application security.
-- Learning more about AI red teaming.
+- Learning more about application security.
+- Exploring AI red teaming.
+- Understanding LLM security and jailbreak resistance.
 - Experimenting with reverse engineering.
 - Building more complex Discord bots.
 - Exploring Minecraft plugin development.
-- Understanding backend infrastructure.
-- Learning more about software architecture.
+- Learning more about backend infrastructure.
+- Understanding software architecture.
 - Building useful developer tools.
-- Improving my understanding of networking and computer systems.
+- Improving my knowledge of networking and computer systems.
 
-I'm always interested in technologies that introduce new ways of approaching software development.
+I don't really have a fixed roadmap. I usually follow whatever interests me, and that tends to lead to some pretty interesting projects.
 
 ---
 
 ## A Few Random Things About Me
 
-- I started with IntelliJ IDEA before using Visual Studio Code.
+- I started with IntelliJ IDEA before moving to Visual Studio Code.
 - Java is my main programming language.
 - I enjoy developing Discord bots with Python.
+- I've experimented with several Linux distributions.
 - I prefer lightweight applications when possible.
-- I like experimenting with technologies outside my usual stack.
-- I've tested jailbreak techniques against three AI models.
-- I enjoy troubleshooting problems almost as much as building the actual project.
-- I like projects that combine multiple areas of development.
 - I don't believe every application needs a database.
-- I enjoy learning by experimenting and building things myself.
+- I've successfully jailbroken three AI models.
+- I've spent thousands of hours experimenting with AI systems, according to my own tracking.
+- I enjoy troubleshooting almost as much as building the actual project.
+- I like projects that combine multiple areas of development.
+- I enjoy exploring technologies outside my usual stack.
 
 ---
 
-## Final Words
+## Thanks for Visiting!
 
-I'm still learning, experimenting, and developing new things. My interests cover multiple areas of software development, and I don't intend to limit myself to a single technology or programming language.
+I'm still learning, experimenting, and building new things. I don't consider myself an expert in everything I work with, and honestly, there's still a lot I want to learn.
 
-Whether it's building a Discord bot, developing a Minecraft plugin, experimenting with AI security, or creating a web application, I enjoy the process of understanding how things work and turning ideas into functional software.
+Whether it's developing a Discord bot, writing a Minecraft plugin, experimenting with AI security, building a website, or playing around with networking, I enjoy the process of figuring things out.
 
-**Thanks for visiting my profile.**
+There's always another idea to try, another bug to fix, or another technology to explore.
+
+**Thanks for checking out my profile!**
