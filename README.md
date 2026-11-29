@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,python,javascript,typescript,nextjs,discord,vscode,arch,mint,kali,ubuntu,debian,androidstudio,figma,mongodb,mysql,postgres,redis,sqlite,firebase,supabase,heroku,unity,unreal,cpp,github,kotlin,unreal,latex,md,neovim,idea,pycharm" />
-</p>
+   </p>
 
 
 I'm a developer who enjoys building software, experimenting with different technologies, and exploring how things work behind the scenes. Most of my interests revolve around software development, cybersecurity, artificial intelligence, automation, and creating tools that solve actual problems.
