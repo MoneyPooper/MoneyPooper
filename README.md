@@ -2,6 +2,11 @@
 
 **Developer | Programmer | AI Security Research Enthusiast | Software Engineering**
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,css,c++,c,python,javascript" />
+</p>
+
+
 I'm a developer who enjoys building software, experimenting with different technologies, and exploring how things work behind the scenes. Most of my interests revolve around software development, cybersecurity, artificial intelligence, automation, and creating tools that solve actual problems.
 
 My primary programming language is **Java**, although I regularly experiment with other languages depending on what I'm building. I enjoy working on everything from Discord bots and Minecraft plugins to web applications, automation systems, and AI security experiments.
@@ -139,7 +144,7 @@ Fun fact: I used IntelliJ IDEA before Visual Studio Code became my primary edito
 
 ### Platforms & Deployment
 
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux" />
 </p>
 
