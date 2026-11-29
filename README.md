@@ -1,6 +1,6 @@
 <img width="2048" height="682" alt="JohnDoedev(1)" src="https://github.com/user-attachments/assets/671ace9d-f09c-4ce7-a5b4-d684fa8c14d4" />
 
-# Hey, i'm JohnDoeDev
+# Hey, I'm JohnDoeDev, just a 9th grader AI nerd
 
 **Developer | Programmer | AI Security Research Enthusiast | Software Engineering**  
 
