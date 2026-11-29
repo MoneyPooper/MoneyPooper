@@ -140,7 +140,7 @@ Fun fact: I used IntelliJ IDEA before Visual Studio Code became my primary edito
 ### Platforms & Deployment
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows" />
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux" />
 </p>
 
 I've explored several platforms for deploying websites and managing development projects.
