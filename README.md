@@ -255,7 +255,7 @@ I believe that understanding how software can fail is an important part of learn
 
 ### 5. AI Security Research
 
-Artificial intelligence security is another subject I find particularly interesting.
+Artificial intelligence security is the biggest subject I find interesting.
 
 I've experimented with AI model behavior, including jailbreak techniques against three different AI models.
 
@@ -270,7 +270,7 @@ Some of the areas I've explored or am interested in exploring include:
 - AI security weaknesses.
 - Responsible AI red teaming.
 
-Fun fact: I tested DeepSeek 1 thousand times in one day!
+Fun fact: I tested DeepSeek 1 thousand times in one day, and my total hours testing AI is 3205!
 
 I find it interesting how different models can respond differently to similar inputs, and how their instruction-following behavior can change depending on context.
 
