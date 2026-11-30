@@ -409,6 +409,10 @@ Here's a little overview of my GitHub activity and the languages appearing in my
   <img src="https://komarev.com/ghpvc/?username=MoneyPooper&label=Profile%20Views&color=808080&style=plastic" />
 </p>
 
+[![MoneyPooper's GitHub stats](https://vercel.app)](https://github.com/stats-organization/github-stats-extended)
+
+
+
 ---
 
 ## What I'm Currently Interested In
