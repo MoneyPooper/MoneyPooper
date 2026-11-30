@@ -1,4 +1,5 @@
- <img width="2048" height="682" alt="JohnDoedev Banner" src="https://github.com/user-attachments/assets/671ace9d-f09c-4ce7-a5b4-d684fa8c14d4" />
+<img width="2048" height="682" alt="JohnDoedev(2)" src="https://github.com/user-attachments/assets/8bbf119d-2627-435b-a597-e6b955b7d799" />
+
 
 # Hey, I'm JohnDoeDev, just a young AI nerd
 
