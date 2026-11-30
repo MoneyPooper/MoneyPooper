@@ -2,7 +2,7 @@
 
 # Hey, I'm JohnDoeDev, just a young AI nerd
 
-**Developer | Programmer | AI Security Research Enthusiast | Software Engineering**
+**Developer | AI Security Research Enthusiast | Software Engineering**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,cpp,python,rust,javascript,typescript,nextjs,discord,spotify,vscode,arch,mint,kali,ubuntu,debian,figma,mongodb,mysql,postgres,sqlite,github,idea,git,css" />
