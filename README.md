@@ -399,11 +399,17 @@ Here's a quick overview of my development setup and the technologies I use or ex
 
 ## GitHub Statistics
 
-Here's a little overview of my GitHub activity and the languages appearing in my public repositories.
+Here's a little overview of my GitHub activities appearing in my public repositories.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MoneyPooper&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoneyPooper&layout=compact&hide_border=true&theme=transparent" height="180" />
+</p>
+
+## Top Languages Used In Repositories
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoneyPooper&layout=donut&theme=transparent&hide_border=true&langs_count=10" />
 </p>
 
 <p align="center">
