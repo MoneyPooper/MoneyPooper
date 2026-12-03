@@ -262,7 +262,11 @@ I like creating small tools that make repetitive tasks easier.
 
 This includes automation scripts, command-line utilities, application helpers, and other development-related experiments.
 
-I don't think every project needs to be a massive application. Sometimes a small utility that does one thing properly is more useful than something unnecessarily complicated.
+I don't think every project needs to be a massive application. Sometimes a small utility that does one thing 
+properly is more useful than something unnecessarily complicated.
+
+### My Upcoming Projects:
+- StarksSecurity: My Minecraft server plugin that helps server owners prevent their servers from exploits, botting, and more. It currently has more than 45k LOC, I'm planning to make a "PRO" version of the plugin that has a custom web dashboard and more features, I currently need some help because im just a solo developer, if you want to help me, just DM me on Discord, my username is: .johndoedev
 
 ---
 
