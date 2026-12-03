@@ -6,7 +6,7 @@
 **Developer | AI Security Research Enthusiast | Software Engineering**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,cpp,python,rust,javascript,typescript,nextjs,discord,spotify,vscode,arch,mint,kali,ubuntu,debian,figma,mongodb,mysql,postgres,sqlite,github,idea,git,css" />
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,windows,linux,java,html,c,cpp,python,rust,javascript,typescript,nextjs,discord,spotify,vscode,arch,mint,kali,ubuntu,debian,figma,mongodb,mysql,postgres,sqlite,github,idea,git,css,mistral,whitehat" />
 </p>
 
 I'm a young developer who enjoys building software, experimenting with technology, and figuring out how things work behind the scenes.
