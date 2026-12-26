@@ -1,7 +1,4 @@
-<img width="2048" height="682" alt="JohnDoedev(2)" src="https://github.com/user-attachments/assets/8bbf119d-2627-435b-a597-e6b955b7d799" />
-
-
-# Hey, I'm JohnDoeDev, just a young AI nerd
+# Hello, I am reprap! Nice to meet you!
 
 **Developer | AI Security Research Enthusiast | Software Engineering**
 
